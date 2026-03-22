@@ -1,0 +1,7 @@
+{
+  "model_type": "Random Forest",
+  "is_tuned": true,
+  "rmse": 0.8499,
+  "r2_score": 0.9032,
+  "n_features": 5
+}
