@@ -19,7 +19,7 @@
 **Target Variable:**
 * **mental_fatigue_score:** ระดับความล้าทางจิตใจ (คะแนน 0.0 - 10.0)
 
-## 🛠️ กระบวนการพัฒนาโมเดล (Methodology)
+## กระบวนการพัฒนาโมเดล (Methodology)
 * **Exploratory Data Analysis (EDA):** มีการวิเคราะห์การกระจายตัวของข้อมูล ตรวจสอบ Outliers และดูความสัมพันธ์ (Correlation) ของแต่ละตัวแปร
 * **Data Preprocessing:** มีการใช้ `Pipeline` ร่วมกับ `StandardScaler` เพื่อปรับสเกลข้อมูลให้เหมาะสมก่อนนำเข้าโมเดล
 * **Model Selection & Tuning:** มีการเปรียบเทียบโมเดลหลายตัวอย่างเป็นระบบ ได้แก่ Linear Regression, Random Forest และ XGBoost
